@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lyon — Guide informatif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fafafa;--card:#ffffff;--muted:#6b7280;--accent:#0ea5a4;--radius:12px;--max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:#f7fafc;color:#0b1220;line-height:1.5;padding:28px 16px;display:flex;justify-content:center}
+    .container{width:100%;max-width:var(--max-width)}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,#fef3c7,#fef08a);display:flex;align-items:center;justify-content:center;font-weight:800;color:#2d3748}
+    nav{display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:22px;align-items:center}
+    .hero .card{background:var(--card);padding:26px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h1{margin:0 0 8px;font-size:28px}
+    .lead{margin:0 0 12px;color:var(--muted)}
+
+    .features{display:flex;gap:10px;flex-wrap:wrap}
+    .feature{background:#f1f5f9;padding:10px 12px;border-radius:10px;font-weight:600;color:var(--muted)}
+
+    .preview{padding:12px;border-radius:10px;background:linear-gradient(180deg,rgba(10,20,30,0.02),transparent)}
+    .meta{display:flex;gap:8px;align-items:center;color:var(--muted);font-size:13px}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .small{font-size:14px;color:var(--muted)}
+
+    .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+    footer{margin-top:18px;color:var(--muted);font-size:13px;text-align:center}
+
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid #e6eef6;padding:10px;border-radius:8px;color:inherit;font-size:14px}
+    input::placeholder,textarea::placeholder{color:var(--muted)}
+
+    @media (max-width:980px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:560px){.grid{grid-template-columns:1fr}.logo{width:44px;height:44px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">LY</div>
+        <div>
+          <div style="font-weight:700">Lyon — Guide informatif</div>
+          <div class="small" style="color:var(--muted);font-size:13px">Histoire, culture et monuments essentiels</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#histoire">Histoire</a>
+        <a href="#culture">Culture</a>
+        <a href="#monuments">Monuments</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="card">
+        <h1>Bienvenue à Lyon</h1>
+        <p class="lead">Lyon est une ville riche d'histoire et de traditions, située au confluent du Rhône et de la Saône. Ce guide présente les informations historiques et culturelles essentielles pour comprendre la ville.</p>
+
+        <div class="features">
+          <div class="feature">Fondation romaine</div>
+          <div class="feature">Patrimoine UNESCO</div>
+          <div class="feature">Gastronomie renommée</div>
+        </div>
+
+        <div style="margin-top:14px" class="small">Utilisez ce fichier comme base : enregistrez-le sous <code>index.html</code> et téléversez-le sur GitHub Pages ou Netlify pour le publier en ligne.</div>
+      </div>
+
+      <aside class="preview card">
+        <h3>Aperçu visuel</h3>
+        <div class="meta"><span style="font-weight:700">Lyon</span><span class="small">· France</span></div>
+        <img src="https://source.unsplash.com/featured/?lyon,river" alt="Lyon" style="width:100%;border-radius:8px;margin-top:10px;object-fit:cover;height:160px">
+        <p class="small" style="margin-top:10px;color:var(--muted)">Images fournies depuis Unsplash (requêtes dynamiques). Remplacez les URLs par des photos locales si vous préférez un contrôle total.</p>
+      </aside>
+    </section>
+
+    <section id="histoire" style="margin-top:18px">
+      <div class="card">
+        <h2>Histoire</h2>
+        <p class="small">Lyon est née comme colonie romaine appelée <em>Lugdunum</em>, fondée en 43 av. J.-C. Elle devint rapidement la capitale de la Gaule romaine et un centre administratif et commercial majeur. De nombreux vestiges romains — théâtres, murs et mosaïques — témoignent de cette période antique.</p>
+        <ul class="small" style="color:var(--muted)">
+          <li><strong>Fondation :</strong> 43 av. J.-C. (Lugdunum).</li>
+          <li><strong>Rôle :</strong> capitale de la Gaule romaine puis ville médiévale et centre de l'industrie de la soie aux XVI–XVIIIᵉ siècles.</li>
+          <li><strong>Patrimoine :</strong> le cœur historique de Lyon est inscrit au patrimoine mondial de l'UNESCO.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="culture" style="margin-top:12px">
+      <div class="card">
+        <h2>Culture et gastronomie</h2>
+        <p class="small">Lyon est largement reconnue pour sa tradition culinaire. Les <em>bouchons lyonnais</em> proposent une cuisine de terroir, et la région autour de Lyon est célèbre pour ses vins. La ville accueille aussi des institutions culturelles — musées, scènes musicales et festivals qui animent la vie locale.</p>
+        <div style="margin-top:10px" class="small" style="color:var(--muted)">
+          <strong>Points culturels :</strong>
+          <ul class="small" style="color:var(--muted)">
+            <li>Musée des Beaux-Arts de Lyon</li>
+            <li>Théâtres et salles de concert (Opéra, Auditorium)</li>
+            <li>Fête des Lumières (événement annuel phare)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="monuments" style="margin-top:12px">
+      <div class="grid">
+        <div class="card">
+          <h3>Vieux Lyon et la Basilique</h3>
+          <p class="small">Vieux Lyon conserve des ruelles médiévales, des traboules (passages secrets) et la Basilique Notre‑Dame de Fourvière, perchée sur la colline et offrant un panorama exceptionnel sur la ville.</p>
+        </div>
+        <div class="card">
+          <h3>Presqu'île et Place Bellecour</h3>
+          <p class="small">La Presqu'île entre Rhône et Saône est le cœur commercial et culturel, avec la grande Place Bellecour, l'une des plus vastes places d'Europe.</p>
+        </div>
+        <div class="card">
+          <h3>Théâtres romains et patrimoine antique</h3>
+          <p class="small">Les théâtres romains de Fourvière et le musée de Lugdunum racontent l'époque romaine de la ville.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:16px">
+      <div class="card">
+        <h3>Galerie</h3>
+        <div class="gallery">
+          <img src="https://source.unsplash.com/collection/190727/800x600?lyon" alt="Lyon 1">
+          <img src="https://source.unsplash.com/featured/?vieux-lyon" alt="Vieux Lyon">
+          <img src="https://source.unsplash.com/featured/?fourviere,lyon" alt="Fourviere">
+          <img src="https://source.unsplash.com/featured/?place-bellecour,lyon" alt="Bellecour">
+        </div>
+        <p class="small" style="margin-top:8px;color:var(--muted)">Remplacez les images par vos propres fichiers si vous souhaitez un affichage permanent (les URLs Unsplash utilisées ici retournent des images dynamiques).</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:12px">
+      <div class="card">
+        <h3>Contact</h3>
+        <form id="contactForm" onsubmit="return false;">
+          <input id="name" placeholder="Nom" required>
+          <input id="email" placeholder="E-mail" required>
+          <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+          <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+            <button id="sendBtn" class="btn" style="border:none;cursor:pointer">Envoyer</button>
+            <div id="status" class="small" style="color:var(--muted)">Envoi désactivé (démo)</div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div style="margin-top:18px;color:var(--muted);font-size:13px;text-align:center">© 2025 — Guide informatif sur Lyon • Créé avec l'aide de ChatGPT</div>
+    </footer>
+  </div>
+
+  <script>
+    const btn = document.getElementById('sendBtn');
+    const status = document.getElementById('status');
+    btn.addEventListener('click', ()=>{
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email || !message){ status.textContent = 'Veuillez remplir tous les champs.'; return; }
+      status.textContent = 'Envoyé ! Merci — ceci est une démonstration.';
+      document.getElementById('contactForm').reset();
+      setTimeout(()=>{ status.textContent = 'Envoi désactivé (démo)'; }, 3500);
+    });
+  </script>
+</body>
+</html>
